@@ -1,0 +1,20 @@
+# Sensitive data
+cookies.txt
+.env
+*.secret
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Downloads
+downloads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

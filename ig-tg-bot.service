@@ -1,0 +1,16 @@
+[Unit]
+Description=Instagram Telegram Downloader Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/ig-tg-bot
+Environment="TELEGRAM_BOT_TOKEN=YOUR_BOT_TOKEN_HERE"
+Environment="INSTAGRAM_COOKIE_FILE=/opt/ig-tg-bot/cookies.txt"
+ExecStart=/opt/ig-tg-bot/venv/bin/python3 /opt/ig-tg-bot/main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
